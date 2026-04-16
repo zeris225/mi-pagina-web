@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academia Elite PRO | Fútbol Formativo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">ELITE<span>PRO</span></div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#metodologia">Entrenamiento</a></li>
+            <li><a href="#sedes">Sedes</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#contacto" class="btn-nav">Inscripciones</a></li>
+        </ul>
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <header id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>FORJANDO A LOS <br><span class="highlight">CRACKS DEL FUTURO</span></h1>
+            <p>La mejor formación técnica y física en Lima y Selva Central.</p>
+            <div class="hero-btns">
+                <a href="#sedes" class="btn-primary">Ver Sedes</a>
+                <a href="#contacto" class="btn-outline">Clase de Prueba</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="metodologia" class="section">
+        <div class="container">
+            <h2 class="section-title">Nuestra Metodología</h2>
+            <div class="grid-3">
+                <div class="card-info">
+                    <i class="fas fa-running"></i>
+                    <h3>Alto Rendimiento</h3>
+                    <p>Preparación física especializada por categorías.</p>
+                </div>
+                <div class="card-info">
+                    <i class="fas fa-brain"></i>
+                    <h3>Inteligencia Táctica</h3>
+                    <p>Enseñamos a pensar y tomar decisiones en el campo.</p>
+                </div>
+                <div class="card-info">
+                    <i class="fas fa-medal"></i>
+                    <h3>Competencia</h3>
+                    <p>Participación en Copa Federación y torneos locales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sedes" class="section bg-dark">
+        <div class="container">
+            <h2 class="section-title">Nuestras 5 Sedes</h2>
+            <p class="subtitle">Entrena cerca de casa</p>
+            
+            <div class="sedes-grid">
+                <div class="sede-card">
+                    <div class="sede-img" style="background-image: url('https://images.unsplash.com/photo-1575361204480-aadea25e6e68?w=500');"></div>
+                    <div class="sede-info">
+                        <h3>Los Olivos</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Complejo "El Trébol"</p>
+                        <a href="https://wa.me/51999999999?text=Info%20Sede%20Los%20Olivos" class="btn-small" target="_blank">Ver Horarios</a>
+                    </div>
+                </div>
+
+                <div class="sede-card">
+                    <div class="sede-img" style="background-image: url('https://images.unsplash.com/photo-1551958219-acbc608c6377?w=500');"></div>
+                    <div class="sede-info">
+                        <h3>Comas</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Parque Zonal Sinchi Roca</p>
+                        <a href="https://wa.me/51999999999?text=Info%20Sede%20Comas" class="btn-small" target="_blank">Ver Horarios</a>
+                    </div>
+                </div>
+
+                <div class="sede-card">
+                    <div class="sede-img" style="background-image: url('https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=500');"></div>
+                    <div class="sede-info">
+                        <h3>S.J.L.</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Club Huiracocha</p>
+                        <a href="https://wa.me/51999999999?text=Info%20Sede%20SJL" class="btn-small" target="_blank">Ver Horarios</a>
+                    </div>
+                </div>
+
+                <div class="sede-card">
+                    <div class="sede-img" style="background-image: url('https://images.unsplash.com/photo-1529900748604-07564a03e7a6?w=500');"></div>
+                    <div class="sede-info">
+                        <h3>Tarapoto</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Estadio Municipal</p>
+                        <a href="https://wa.me/51999999999?text=Info%20Sede%20Tarapoto" class="btn-small" target="_blank">Ver Horarios</a>
+                    </div>
+                </div>
+
+                <div class="sede-card">
+                    <div class="sede-img" style="background-image: url('https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=500');"></div>
+                    <div class="sede-info">
+                        <h3>Carabayllo</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Estadio Lolo Fernandez</p>
+                        <a href="https://wa.me/51999999999?text=Info%20Sede%20Carabayllo" class="btn-small" target="_blank">Ver Horarios</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="section">
+        <div class="container">
+            <h2 class="section-title">Galería de Talentos</h2>
+            
+            <div class="filter-buttons">
+                <button class="btn-filter active" data-filter="all">Todas</button>
+                <button class="btn-filter" data-filter="olivos">Los Olivos</button>
+                <button class="btn-filter" data-filter="tarapoto">Tarapoto</button>
+                <button class="btn-filter" data-filter="sjl">S.J.L.</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="olivos">
+                    <img src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?w=500" alt="Entrenamiento">
+                    <div class="overlay">Los Olivos - Sub 12</div>
+                </div>
+                <div class="gallery-item" data-category="tarapoto">
+                    <img src="https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=500" alt="Partido">
+                    <div class="overlay">Tarapoto - Torneo</div>
+                </div>
+                <div class="gallery-item" data-category="sjl">
+                    <img src="https://images.unsplash.com/photo-1579952363873-27f3bade8f55?w=500" alt="Gol">
+                    <div class="overlay">S.J.L. - Prácticas</div>
+                </div>
+                <div class="gallery-item" data-category="olivos">
+                    <img src="https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?w=500" alt="Equipo">
+                    <div class="overlay">Los Olivos - Táctica</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="section bg-dark">
+        <div class="container contact-wrapper">
+            <div class="contact-form">
+                <h2>¡Únete al Equipo!</h2>
+                <p>Déjanos tus datos y te contactaremos para una clase de prueba.</p>
+                <form>
+                    <input type="text" placeholder="Nombre del Alumno" required>
+                    <input type="text" placeholder="Nombre del Apoderado" required>
+                    <input type="tel" placeholder="WhatsApp" required>
+                    <select required>
+                        <option value="" disabled selected>Selecciona Sede de Interés</option>
+                        <option value="olivos">Los Olivos</option>
+                        <option value="comas">Comas</option>
+                        <option value="sjl">S.J.L.</option>
+                        <option value="tarapoto">Tarapoto</option>
+                        <option value="carabayllo">Carabayllo</option>
+                    </select>
+                    <button type="submit" class="btn-primary full-width">Enviar Solicitud</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Academia Elite PRO. Todos los derechos reservados.</p>
+    </footer>
+
+    <a href="https://wa.me/51999999999?text=Hola,%20quisiera%20informes%20sobre%20la%20academia" class="btn-wsp" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <div id="promoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>🔥 ¡OFERTA DE VERANO! 🔥</h2>
+            <p>Matrícula <strong>GRATIS</strong> en Tarapoto y Comas.</p>
+            <p>Solo para los primeros 20 inscritos.</p>
+            <a href="#contacto" class="btn-primary" id="btn-modal-action">Aprovechar Oferta</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
